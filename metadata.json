@@ -1,0 +1,5 @@
+{
+  "name": "Plex File Renamer AI",
+  "description": "An intelligent file renaming tool for Plex, powered by Gemini. Upload your media files, and it will generate the correct naming convention for movies and TV shows, providing a downloadable script to rename them automatically.",
+  "requestFramePermissions": []
+}
